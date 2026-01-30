@@ -1,0 +1,162 @@
+/* Global styling */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+:root {
+    --primary-color: #ede8d056;
+    --secondary-color: #896129;
+    --neutral-color: #ede8d0;
+    --primary-font: "Playfair Display", serif;
+    --secondary-font: "Montserrat", sans-serif;
+    --accent-color: #666;
+    --logo-font:  "Asimovian", sans-serif;
+}
+
+/* Utility Bar */
+
+.announcement-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary-color);
+    background-color: var(--neutral-color);
+    min-height: 5vh;
+}
+
+#announcementBar span {
+    font-size: 18px;
+}
+
+/* Header */
+
+.siteHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: var(--primary-color);
+    min-height: 10vh;
+}
+
+.siteLogo a {
+    color: var(--secondary-color);
+    font-family: var(--logo-font);
+}
+
+.mainNav ul {
+    display: flex;
+    width: 35vw;
+    justify-content: space-around;
+    align-items: center;
+    margin-right: 58px;
+}
+
+.mainNav ul a {
+    color: var(--secondary-color);
+}
+
+.mainNav ul a:hover {
+    text-decoration: underline var(--secondary-color);
+    text-underline-offset: 3px;
+}
+
+.contactIcon {
+    width: 3vw;
+    height: 6vh;
+}
+
+
+/* Hero Section */
+
+.hero {
+    background-color: var(--primary-color);
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+   
+}
+
+/* Hero Content Section */
+
+.heroContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.heroContent h1 {
+    font-size: 90px;
+    line-height: 0.8;
+    color: var(--secondary-color);
+    font-weight: 300;
+    overflow: hidden;
+}
+
+.heroContent span {
+    font-size: 20px;
+    font-style: italic;
+    margin-left: 6rem;
+    color: var(--accent-color);
+    font-family: 'Dancing script', cursive;
+    line-height: 1.1;
+}
+
+.hero .heroTitle {
+    margin-left: 4rem;
+}
+
+.productDescription {
+    margin-top: 2.5rem;
+}
+
+.productDescription h5 {
+    color: var(--secondary-color);
+}
+
+.productDescription p {
+    color: #666;
+}
+
+.btn {
+    background-color: var(--secondary-color);
+    font-family: var(--secondary-font);
+    width: 100px;
+    height: 30px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-weight: 500;
+    margin-top: 15px;
+    color: var(--neutral-color);
+}
+
+/* Hero Image Section */
+
+.imageContent {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heroImage {
+    width: 400px;
+    height: 510px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 50% 50% 0 0;
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
